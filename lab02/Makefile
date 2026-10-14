@@ -13,7 +13,6 @@ main.bin: src/main.c
 	$(CC) $(C_OPTS) $< -o ./dist/$@
 run: clean prep compile
 	./dist/main.bin
-	rm -f ./dist/main.bin
 	
 check: 
 	clang-format --verbose -dry-run --Werror src/*
