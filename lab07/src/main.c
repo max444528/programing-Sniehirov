@@ -5,7 +5,7 @@
 
 int is_prime_number(int number);
 int centering_with_a_filler(char filler,char dic[]);
-int pari(int dic[]);
+int pari(int dic[], int len);
 
 /** Центрувати заданий рядок на площині з із заданим заповнювачем**/
 int main(int argc, char *argv[])
@@ -14,6 +14,7 @@ int main(int argc, char *argv[])
       char filler;
       char *dic;
       int n_dic[3] = {8, 9,10};
+      int len = sizeof(n_dic) / sizeof(n_dic[0]);
       
       if (argc > 1){
             number = atoi(argv[1]);
@@ -35,7 +36,7 @@ int main(int argc, char *argv[])
       
       centering_with_a_filler(filler, dic);
       
-      pari(n_dic);
+      pari(n_dic, len);
       
       return 0;	
 }
@@ -88,18 +89,18 @@ int centering_with_a_filler(char filler,char dic[]){
       return 0;
 }
 
-int pari(int dic[]){
+/**Обчислити пари чисел якщо перше менше за друге**/
+int pari(int dic[], int len){
     int first_number;
     int second_number;
     int par = 0;
-    
-    for(int i = 0; i<3 - 1; i++){
+    /**Зайдемо в масив чисел і візьмемо перший елемент**/
+    for(int i = 0; i<len- 1; i++){
        first_number = dic[i];
-       for(int y = 1; y<3; y++){
-           second_number = dic[y];
-           if(first_number < second_number){
-               par++;
-           }
+       /**Порівняємо перше число з другим та якщо переше число менше то додамо 1**/
+       second_number = dic[i+1];
+       if(first_number < second_number){
+            par++;
        } 
        
     }
