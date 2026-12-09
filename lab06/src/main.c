@@ -7,7 +7,7 @@ int main()
 {     
       /** Вводимо наші змінні**/
       char filler = '_';
-      char dic[] = "Ivanov  ";
+      char dic[] = "Ivano        ";
       int amount = sizeof(dic) - 1;
       char dic2[sizeof(dic)] = {0};
       int spaces = 0;
