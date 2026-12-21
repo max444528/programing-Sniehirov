@@ -13,7 +13,7 @@ int main(int argc, char *argv[])
       int number;
       char filler;
       char *dic;
-      int n_dic[3] = {8, 9,10};
+      int n_dic[5] = {6, 7, 8, 9,10};
       int len = sizeof(n_dic) / sizeof(n_dic[0]);
       
       if (argc > 1){
@@ -91,18 +91,13 @@ int centering_with_a_filler(char filler,char dic[]){
 
 /**Обчислити пари чисел якщо перше менше за друге**/
 int pari(int dic[], int len){
-    int first_number;
-    int second_number;
     int par = 0;
     /**Зайдемо в масив чисел і візьмемо перший елемент**/
     for(int i = 0; i<len- 1; i++){
-       first_number = dic[i];
        /**Порівняємо перше число з другим та якщо переше число менше то додамо 1**/
-       second_number = dic[i+1];
-       if(first_number < second_number){
+       if(dic[i] < dic[i+1]){
             par++;
-       } 
-       
+       }  
     }
     printf("%d\n", par);
     return 0;   
