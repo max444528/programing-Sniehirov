@@ -23,5 +23,5 @@ check:
 	
 all: clean prep compile check
 
-dox: doxygen Doxyfile
+doxygen: doxygen Doxyfile
 	
