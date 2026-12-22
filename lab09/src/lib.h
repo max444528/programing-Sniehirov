@@ -23,7 +23,7 @@ int is_prime_number(int number);
  * @param dic[] масив з словом
  * @return в термінал центроване слово
  **/
-char *centering_with_a_filler(char filler,const char *dic);
+char *centering_with_a_filler(char filler, char *dic);
 
 /** Функція обчислення пар
  *

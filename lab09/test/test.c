@@ -16,7 +16,7 @@ END_TEST
 START_TEST(test_centering_with_a_filler) {
 #define EXPERIMENTS_DIC "Ivano     "
 #define EXPERIMENTS_FILLER '_'
-    const char *expected = "__Ivano___";
+    char *expected = "__Ivano___";
     char *actual = centering_with_a_filler(EXPERIMENTS_FILLER, EXPERIMENTS_DIC);
 
     ck_assert_str_eq(actual, expected);

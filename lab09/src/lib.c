@@ -31,7 +31,7 @@ int is_prime_number(int number){
 
 
 
-char *centering_with_a_filler(char filler, const char *dic) {
+char *centering_with_a_filler(char filler, char *dic) {
     size_t total_len = strlen(dic);
 
     size_t word_len = total_len;
